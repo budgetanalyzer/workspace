@@ -169,7 +169,7 @@
     "mitmproxy": {
       "owner": "normal-user",
       "method": "pipx",
-      "version": "12.3.1",
+      "version": "12.3.2",
       "policy": "explicit-reviewed-refresh",
       "check": [
         "mitmproxy",
